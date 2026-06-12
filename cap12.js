@@ -1,0 +1,12 @@
+let titulo = document.querySelector("#titulo");
+console.log(titulo);
+
+let subtitulo = document.querySelector(".subtitulo");
+console.log(subtitulo);
+
+let parrafo = document.querySelector(".parrafo");
+console.log(parrafo);
+
+let elemntos = document.querySelectorAll(".parrafo");
+console.log(elemntos);
+
